@@ -1,16 +1,47 @@
-## Hi there 👋
 
-<!--
-**Kaushal-Lamichhane/Kaushal-Lamichhane** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+# Hi, I'm Kaushal 👋
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Frontend Developer Intern | BSc CSIT Graduate
+
+Building responsive, user-friendly web applications with React and TypeScript.
+
+[LinkedIn](https://www.linkedin.com/in/kaushal-lamichhane-360ab8232/) · [Portfolio](https://kaushall.com.np)
+
+</div>
+
+---
+
+### About Me
+
+- Frontend Developer Intern at CodAvatar
+- BSc CSIT graduate
+- Learning and building with React, TypeScript, and GraphQL
+- Interested in creating clean, accessible, and responsive user interfaces
+
+### Tech Stack
+
+**Frontend:** React, TypeScript, JavaScript, HTML, CSS, Tailwind CSS
+
+**Tools:** Git, GitHub, Vite, Apollo Client
+
+### Featured Projects
+
+| Project | Description |
+|---|---|
+| TaskFlow | Task management dashboard built with React and TypeScript |
+| Weather App | Weather application using JavaScript |
+| Rock Paper Scissors | Interactive browser game |
+
+### Current Focus
+
+Building practical frontend projects, improving my React skills, and learning modern web development workflows.
+
+---
+
+<div align="center">
+
+Thanks for visiting my profile! 🚀
+
+</div>
